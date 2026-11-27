@@ -56,9 +56,9 @@ const ROLE_OPTIONS = [
 ];
 
 const WORK_MODE_OPTIONS = [
-  'Remote Worldwide',
+  'Remote',
   'Hybrid',
-  'Onsite (Peshawar / PK)',
+  'Onsite',
   'Contract / Retainer'
 ];
 
@@ -107,19 +107,19 @@ const Contact = () => {
 
       const messageContent = isJob
         ? `INQUIRY TYPE: Job / Hiring Opportunity\n` +
-          `Company / Organization: ${formData.company || 'Not Specified'}\n` +
-          `Role Type: ${formData.roleType}\n` +
-          `Work Mode: ${formData.workMode}\n` +
-          `Contact Name: ${formData.name}\n` +
-          `Work Email: ${formData.email}\n\n` +
-          `Role Scope & Details:\n${formData.message}`
+        `Company / Organization: ${formData.company || 'Not Specified'}\n` +
+        `Role Type: ${formData.roleType}\n` +
+        `Work Mode: ${formData.workMode}\n` +
+        `Contact Name: ${formData.name}\n` +
+        `Work Email: ${formData.email}\n\n` +
+        `Role Scope & Details:\n${formData.message}`
         : `INQUIRY TYPE: Client Project / SaaS Build\n` +
-          `Project / System: ${formData.service}\n` +
-          `Estimated Budget: ${formData.budget}\n` +
-          `Desired Timeline: ${formData.timeline}\n` +
-          `Client Name: ${formData.name}\n` +
-          `Email: ${formData.email}\n\n` +
-          `Requirements & Scope:\n${formData.message}`;
+        `Project / System: ${formData.service}\n` +
+        `Estimated Budget: ${formData.budget}\n` +
+        `Desired Timeline: ${formData.timeline}\n` +
+        `Client Name: ${formData.name}\n` +
+        `Email: ${formData.email}\n\n` +
+        `Requirements & Scope:\n${formData.message}`;
 
       const payload = {
         name: formData.name,
@@ -223,18 +223,16 @@ const Contact = () => {
                   whileInView="visible"
                   viewport={{ once: true }}
                   variants={fadeUp}
-                  className={`group flex items-start gap-4 p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${
-                    isHighlight
-                      ? 'border-emerald-500/40 bg-emerald-500/[0.04] dark:bg-emerald-500/[0.08] hover:border-emerald-500 shadow-sm'
-                      : 'border-slate-200 dark:border-[#241f42] bg-slate-50/50 dark:bg-[#100e21] hover:border-gold/40'
-                  }`}
+                  className={`group flex items-start gap-4 p-4 sm:p-5 rounded-2xl border transition-all duration-300 ${isHighlight
+                    ? 'border-emerald-500/40 bg-emerald-500/[0.04] dark:bg-emerald-500/[0.08] hover:border-emerald-500 shadow-sm'
+                    : 'border-slate-200 dark:border-[#241f42] bg-slate-50/50 dark:bg-[#100e21] hover:border-gold/40'
+                    }`}
                 >
                   <div
-                    className={`flex-shrink-0 w-11 h-11 rounded-full flex items-center justify-center transition-transform group-hover:scale-105 ${
-                      isHighlight
-                        ? 'bg-[#25D366] text-white shadow-md shadow-green-500/20'
-                        : 'bg-gold/10 text-gold'
-                    }`}
+                    className={`flex-shrink-0 w-11 h-11 rounded-full flex items-center justify-center transition-transform group-hover:scale-105 ${isHighlight
+                      ? 'bg-[#25D366] text-white shadow-md shadow-green-500/20'
+                      : 'bg-gold/10 text-gold'
+                      }`}
                   >
                     <Icon size={19} strokeWidth={2.2} />
                   </div>
@@ -243,11 +241,10 @@ const Contact = () => {
                       {label}
                     </p>
                     <p
-                      className={`font-semibold text-sm ${
-                        isHighlight
-                          ? 'text-emerald-700 dark:text-emerald-300'
-                          : 'text-slate-800 dark:text-[#f3efe4]'
-                      }`}
+                      className={`font-semibold text-sm ${isHighlight
+                        ? 'text-emerald-700 dark:text-emerald-300'
+                        : 'text-slate-800 dark:text-[#f3efe4]'
+                        }`}
                     >
                       {value}
                     </p>
@@ -302,11 +299,10 @@ const Contact = () => {
               <button
                 type="button"
                 onClick={() => setInquiryType('job')}
-                className={`flex-1 py-2.5 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${
-                  inquiryType === 'job'
-                    ? 'bg-gold text-slate-950 shadow-sm'
-                    : 'text-slate-600 dark:text-[#a79fc9] hover:text-slate-950 dark:hover:text-white'
-                }`}
+                className={`flex-1 py-2.5 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${inquiryType === 'job'
+                  ? 'bg-gold text-slate-950 shadow-sm'
+                  : 'text-slate-600 dark:text-[#a79fc9] hover:text-slate-950 dark:hover:text-white'
+                  }`}
               >
                 <Briefcase size={14} strokeWidth={2.4} />
                 <span>Job / Hiring Opportunity</span>
@@ -315,11 +311,10 @@ const Contact = () => {
               <button
                 type="button"
                 onClick={() => setInquiryType('project')}
-                className={`flex-1 py-2.5 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${
-                  inquiryType === 'project'
-                    ? 'bg-gold text-slate-950 shadow-sm'
-                    : 'text-slate-600 dark:text-[#a79fc9] hover:text-slate-950 dark:hover:text-white'
-                }`}
+                className={`flex-1 py-2.5 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-2 cursor-pointer ${inquiryType === 'project'
+                  ? 'bg-gold text-slate-950 shadow-sm'
+                  : 'text-slate-600 dark:text-[#a79fc9] hover:text-slate-950 dark:hover:text-white'
+                  }`}
               >
                 <Rocket size={14} strokeWidth={2.4} />
                 <span>Project / SaaS Inquiry</span>
@@ -355,11 +350,10 @@ const Contact = () => {
                     onFocus={() => setFocused('name')}
                     onBlur={() => setFocused(null)}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className={`${inputBase} ${
-                      focused === 'name'
-                        ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
-                        : 'border-slate-200 dark:border-[#3a3560]'
-                    }`}
+                    className={`${inputBase} ${focused === 'name'
+                      ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
+                      : 'border-slate-200 dark:border-[#3a3560]'
+                      }`}
                   />
                 </div>
 
@@ -377,11 +371,10 @@ const Contact = () => {
                     onFocus={() => setFocused('email')}
                     onBlur={() => setFocused(null)}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className={`${inputBase} ${
-                      focused === 'email'
-                        ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
-                        : 'border-slate-200 dark:border-[#3a3560]'
-                    }`}
+                    className={`${inputBase} ${focused === 'email'
+                      ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
+                      : 'border-slate-200 dark:border-[#3a3560]'
+                      }`}
                   />
                 </div>
               </div>
@@ -405,11 +398,10 @@ const Contact = () => {
                         onFocus={() => setFocused('company')}
                         onBlur={() => setFocused(null)}
                         onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                        className={`${inputBase} ${
-                          focused === 'company'
-                            ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
-                            : 'border-slate-200 dark:border-[#3a3560]'
-                        }`}
+                        className={`${inputBase} ${focused === 'company'
+                          ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
+                          : 'border-slate-200 dark:border-[#3a3560]'
+                          }`}
                       />
                     </div>
 
@@ -447,11 +439,10 @@ const Contact = () => {
                           key={mode}
                           onClick={() => setFormData({ ...formData, workMode: mode })}
                           aria-pressed={formData.workMode === mode}
-                          className={`px-2.5 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${
-                            formData.workMode === mode
-                              ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
-                              : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
-                          }`}
+                          className={`px-2.5 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${formData.workMode === mode
+                            ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
+                            : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
+                            }`}
                         >
                           {mode}
                         </button>
@@ -497,11 +488,10 @@ const Contact = () => {
                           key={b}
                           onClick={() => setFormData({ ...formData, budget: b })}
                           aria-pressed={formData.budget === b}
-                          className={`px-3 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${
-                            formData.budget === b
-                              ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
-                              : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
-                          }`}
+                          className={`px-3 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${formData.budget === b
+                            ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
+                            : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
+                            }`}
                         >
                           {b}
                         </button>
@@ -522,11 +512,10 @@ const Contact = () => {
                           key={t}
                           onClick={() => setFormData({ ...formData, timeline: t })}
                           aria-pressed={formData.timeline === t}
-                          className={`px-2.5 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${
-                            formData.timeline === t
-                              ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
-                              : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
-                          }`}
+                          className={`px-2.5 py-2.5 min-h-[42px] flex items-center justify-center rounded-lg text-xs font-semibold border transition-all text-center cursor-pointer ${formData.timeline === t
+                            ? 'bg-gold text-slate-950 border-gold shadow-sm font-bold'
+                            : 'bg-white dark:bg-[#151228] border-slate-200 dark:border-[#3a3560] text-slate-600 dark:text-[#a79fc9] hover:border-gold'
+                            }`}
                         >
                           {t}
                         </button>
@@ -557,11 +546,10 @@ const Contact = () => {
                   onFocus={() => setFocused('message')}
                   onBlur={() => setFocused(null)}
                   onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                  className={`${inputBase} resize-none ${
-                    focused === 'message'
-                      ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
-                      : 'border-slate-200 dark:border-[#3a3560]'
-                  }`}
+                  className={`${inputBase} resize-none ${focused === 'message'
+                    ? 'border-gold ring-2 ring-gold/15 bg-white dark:bg-[#1a1730]'
+                    : 'border-slate-200 dark:border-[#3a3560]'
+                    }`}
                 />
               </div>
 
@@ -571,11 +559,10 @@ const Contact = () => {
                 disabled={loading}
                 whileHover={!loading ? { scale: 1.01 } : {}}
                 whileTap={!loading ? { scale: 0.98 } : {}}
-                className={`group w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-bold text-sm transition-all duration-300 cursor-pointer min-h-[48px] ${
-                  loading
-                    ? 'bg-gold-soft cursor-not-allowed text-slate-950'
-                    : 'bg-gold hover:bg-gold-soft text-slate-950 shadow-md shadow-gold/20'
-                }`}
+                className={`group w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-bold text-sm transition-all duration-300 cursor-pointer min-h-[48px] ${loading
+                  ? 'bg-gold-soft cursor-not-allowed text-slate-950'
+                  : 'bg-gold hover:bg-gold-soft text-slate-950 shadow-md shadow-gold/20'
+                  }`}
               >
                 {loading ? (
                   <>

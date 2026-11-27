@@ -1,30 +1,33 @@
 import API from '../api/axios';
 
 export const downloadCv = async () => {
-  const res = await API.get('/cv');
+  let downloadLink = '/Nabil_Ahmad_Full_Stack_Developer.pdf';
 
-  const driveId = res.data?.driveId;
-  const resumeUrl = res.data?.resumeUrl;
+  try {
+    const res = await API.get('/cv');
+    const driveId = res.data?.driveId;
+    const resumeUrl = res.data?.resumeUrl;
 
-  if (!driveId && !resumeUrl) {
-    throw new Error('CV not found');
+    if (driveId) {
+      downloadLink = `https://drive.google.com/uc?export=download&id=${driveId}`;
+    } else if (resumeUrl) {
+      downloadLink = resumeUrl;
+    }
+  } catch (error) {
+    // If backend or Drive API is unavailable, silently use the verified local PDF
+    downloadLink = '/Nabil_Ahmad_Full_Stack_Developer.pdf';
   }
-
-  // Google Drive direct download link
-  const downloadLink = driveId
-    ? `https://drive.google.com/uc?export=download&id=${driveId}`
-    : resumeUrl;
 
   const isMobile =
     typeof window !== 'undefined' &&
     /iPhone|iPad|iPod|Android|webOS|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
 
   if (isMobile) {
-    // Mobile browsers (Safari/Chrome) block async window.open popups, but location.href starts direct download
     window.location.href = downloadLink;
   } else {
     const link = document.createElement('a');
     link.href = downloadLink;
+    link.download = 'Nabil_Ahmad_Full_Stack_Developer.pdf';
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     document.body.appendChild(link);
@@ -36,3 +39,4 @@ export const downloadCv = async () => {
 
   return { downloadLink };
 };
+

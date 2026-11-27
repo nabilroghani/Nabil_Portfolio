@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nabil Ahmad — Full Stack MERN Developer & AWS Cloud Solutions Architect</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 9mm 12mm 9mm 12mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.35;
+      color: #1e293b;
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
+    }
+    a {
+      color: #0f4c81;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 7px;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid #0f172a;
+    }
+    .name {
+      font-size: 19pt;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #0f172a;
+      margin-bottom: 2px;
+    }
+    .title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #0f4c81;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+    .contact-row {
+      font-size: 8.3pt;
+      color: #475569;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 8px;
+      line-height: 1.3;
+    }
+    .contact-row span {
+      display: inline-flex;
+      align-items: center;
+    }
+    .contact-row .sep {
+      color: #94a3b8;
+      font-weight: bold;
+    }
+    .section {
+      margin-bottom: 7.5px;
+    }
+    .section-title {
+      font-size: 9.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 1.5px;
+      margin-bottom: 4.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .summary-text {
+      font-size: 8.5pt;
+      text-align: justify;
+      color: #334155;
+      line-height: 1.38;
+    }
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.4pt;
+    }
+    .skills-table td {
+      padding: 1.5px 0;
+      vertical-align: top;
+      line-height: 1.32;
+    }
+    .skills-table .skill-cat {
+      width: 22%;
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .skills-table .skill-list {
+      color: #334155;
+    }
+    .item {
+      margin-bottom: 5px;
+    }
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+    .item-title {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .item-subtitle {
+      font-size: 8.4pt;
+      font-weight: 600;
+      color: #0f4c81;
+    }
+    .item-meta {
+      font-size: 8pt;
+      color: #64748b;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+    .item-bullets {
+      list-style-type: disc;
+      margin-left: 14px;
+      color: #334155;
+      font-size: 8.35pt;
+      line-height: 1.33;
+    }
+    .item-bullets li {
+      margin-bottom: 1.5px;
+    }
+    .item-bullets strong {
+      color: #0f172a;
+    }
+    .proj-card {
+      margin-bottom: 5px;
+      padding-bottom: 3.5px;
+      border-bottom: 0.5px dashed #e2e8f0;
+    }
+    .proj-card:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .proj-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1px;
+    }
+    .proj-name {
+      font-size: 9pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .proj-links {
+      font-size: 8pt;
+      color: #0f4c81;
+      font-weight: 600;
+    }
+    .proj-tech {
+      font-size: 8pt;
+      font-weight: 600;
+      color: #475569;
+      margin-bottom: 1.5px;
+    }
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+    .page-header-p2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+      font-size: 8pt;
+      color: #64748b;
+    }
+    .edu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= PAGE 1 ================= -->
+  <div class="header">
+    <div class="name">Nabil Ahmad</div>
+    <div class="title">Full Stack MERN Developer &amp; AWS Cloud Solutions Architect</div>
+    <div class="contact-row">
+      <span>📍 Peshawar, Pakistan (Open to Relocation Worldwide &amp; Remote)</span>
+      <span class="sep">•</span>
+      <span>📞 +92 304 1237882</span>
+      <span class="sep">•</span>
+      <span>✉️ <a href="mailto:contact@nabilahmad.site">contact@nabilahmad.site</a></span>
+      <span class="sep">•</span>
+      <span>✉️ <a href="mailto:nabilroghani96@gmail.com">nabilroghani96@gmail.com</a></span>
+    </div>
+    <div class="contact-row" style="margin-top: 2px;">
+      <span>🌐 Portfolio: <a href="https://www.nabilahmad.site" target="_blank">www.nabilahmad.site</a></span>
+      <span class="sep">•</span>
+      <span>💼 LinkedIn: <a href="https://www.linkedin.com/in/nabil-ahmad-0750002b1" target="_blank">linkedin.com/in/nabil-ahmad</a></span>
+      <span class="sep">•</span>
+      <span>🐙 GitHub: <a href="https://github.com/nabilroghani" target="_blank">github.com/nabilroghani</a></span>
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL SUMMARY -->
+  <div class="section">
+    <div class="section-title">Professional Summary</div>
+    <div class="summary-text">
+      Production-minded <strong>Full Stack MERN Developer &amp; AWS Cloud Solutions Architect</strong> with <strong>3+ years</strong> of hands-on experience designing, engineering, and deploying high-concurrency web applications and multi-tenant SaaS platforms. Architected and shipped two flagship enterprise systems: <strong>EduNexa SMS</strong> (multi-tenant school operations platform with automated fee vouchers, parent alerts, and grading) and <strong>PharmaLogic ERP</strong> (cloud &amp; offline-first pharmacy POS with barcode scanning and batch inventory sync). Proven expertise delivering commercial applications for European (Malta) and international clients at Apptex Software Solutions using <strong>React 19, Next.js 16 (App Router, Server Actions), TypeScript, Node.js, Express.js, MongoDB Atlas, and AWS Cloud Infrastructure</strong> (EC2, S3, Nginx, PM2, Route53, CI/CD). Committed to sub-200ms API performance, WCAG 2.2 AA accessibility, automated testing (Playwright, Vitest), and scalable cloud architecture. Available immediately for full-time, contract, on-site, hybrid, or remote roles.
+    </div>
+  </div>
+
+  <!-- TECHNICAL SKILLS -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <table class="skills-table">
+      <tr>
+        <td class="skill-cat">Frontend Architecture:</td>
+        <td class="skill-list">React 19, Next.js 16 (App Router, Server Components, Server Actions), TypeScript, Vite, Zustand, TanStack React Query, React Hook Form, Zod, Tailwind CSS v4, Framer Motion, Radix UI, Responsive &amp; WCAG 2.2 AA Accessibility</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Backend &amp; Real-Time:</td>
+        <td class="skill-list">Node.js, Express.js, RESTful API Design, Microservices, Socket.io (WebSockets), JWT Authentication, Role-Based Access Control (RBAC), bcrypt, Rate Limiting, Nodemailer, Resend</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Cloud, DevOps &amp; Linux:</td>
+        <td class="skill-list">AWS (EC2, S3, Route53), Nginx (Reverse Proxy &amp; SSL), PM2 Process Management, Linux VPS (Ubuntu), Docker (basic), Git, GitHub Actions (CI/CD Pipelines), Vercel</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Databases &amp; Caching:</td>
+        <td class="skill-list">MongoDB, Mongoose, MongoDB Atlas (Compound Indexing, Aggregation Pipelines, Multi-Tenant Partitioning), Redis (Caching), PostgreSQL, Supabase, Firebase</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">AI &amp; Integrations:</td>
+        <td class="skill-list">Google Gemini 2.0 API, Retrieval-Augmented Generation (RAG), Stripe API (Webhooks, Checkout), Cloudinary CDN, Firebase Auth &amp; Push Notifications, ZegoCloud / Jitsi, n8n Automation</td>
+      </tr>
+      <tr>
+        <td class="skill-cat">Testing &amp; Tooling:</td>
+        <td class="skill-list">Playwright (E2E &amp; Cross-Browser), Vitest (Unit), axe-core (Accessibility Testing), ESLint, Prettier, Postman, Sentry (Error Monitoring)</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- PROFESSIONAL EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <!-- Apptex Software Solutions -->
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <span class="item-title">Web Developer</span> — <span class="item-subtitle">Apptex Software Solutions</span>
+        </div>
+        <span class="item-meta">Jun 2026 – Present | Pakistan (European Clients)</span>
+      </div>
+      <ul class="item-bullets">
+        <li>Architect and deploy production web applications for European (Malta) clients using <strong>Next.js 16 (App Router)</strong>, <strong>React 19</strong>, <strong>TypeScript</strong>, and <strong>Tailwind CSS v4</strong>.</li>
+        <li><strong>Accurit Accountancy</strong> (<a href="https://accuritaccountancy.com" target="_blank">accuritaccountancy.com</a>): Built an accessible corporate platform for a Malta accounting firm with Zod-validated workflows, Resend email automation, <strong>Playwright E2E</strong>, <strong>Vitest</strong> unit tests, and <strong>axe-core WCAG 2.2 AA</strong> compliance.</li>
+        <li><strong>Galea's Kitchen</strong> (<a href="https://galeaskitchen.com" target="_blank">galeaskitchen.com</a>): Engineered a restaurant web application featuring live table bookings via CeleryHQ API, Zustand state management, and automated reservation confirmation alerts.</li>
+        <li><strong>Penitans</strong> (<a href="https://penitans.com" target="_blank">penitans.com</a>): Contributed to an enterprise consultation platform featuring real-time chat (<strong>Socket.io</strong>), video sessions (<strong>ZegoCloud / Jitsi</strong>), Firebase auth &amp; push notifications, and <strong>Stripe</strong> payments.</li>
+        <li><strong>Verbalisers</strong> (<a href="https://verbalisers.com" target="_blank">verbalisers.com</a>): Developed the frontend for a translation agency platform with Supabase quote calculation, React 19, Vite, and GSAP animations.</li>
+        <li>Enforce strict Git/GitHub team pull-request workflows, CI/CD checks, and maintainable component architectures.</li>
+      </ul>
+    </div>
+
+    <!-- Freelance -->
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <span class="item-title">Freelance Full Stack &amp; Cloud Developer</span> — <span class="item-subtitle">Self-Employed</span>
+        </div>
+        <span class="item-meta">2025 – Present | Remote</span>
+      </div>
+      <ul class="item-bullets">
+        <li>Delivered <strong>10+ commercial full-stack web applications</strong> end-to-end (UI/UX, REST APIs, database design, and cloud deployments) across e-commerce, retail, and education sectors.</li>
+        <li><strong>PAK Learners</strong> (<a href="https://paklearners.com" target="_blank">paklearners.com</a>): Developed a MERN exam-preparation platform; deployed on a Hostinger Linux VPS using PM2, Nginx reverse proxy, and custom domain SSL.</li>
+        <li><strong>Baratie Stays</strong>: Vacation rental platform for Malta with Next.js Server Actions, TypeScript, MongoDB Atlas, and structured SEO.</li>
+        <li><strong>Halwiyat ZamZam &amp; Jan Mega Mall</strong>: High-converting e-commerce storefronts (React, Next.js, Cloudinary, Zustand) with order tracking, Cash on Delivery, and Sentry real-time error logging.</li>
+      </ul>
+    </div>
+
+    <!-- Prosoft -->
+    <div class="item">
+      <div class="item-header">
+        <div>
+          <span class="item-title">Web Development Intern</span> — <span class="item-subtitle">Prosoft Empowering Innovation</span>
+        </div>
+        <span class="item-meta">Aug 2024 | Pakistan</span>
+      </div>
+      <ul class="item-bullets">
+        <li>Built responsive web interfaces using HTML5, CSS3, JavaScript, and Bootstrap; mastered professional agile Git workflows.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ================= PAGE 2 ================= -->
+  <div class="page-break"></div>
+  <div class="page-header-p2">
+    <span>Nabil Ahmad — Full Stack MERN Developer &amp; AWS Cloud Solutions Architect</span>
+    <span>contact@nabilahmad.site | +92 304 1237882 | Page 2</span>
+  </div>
+
+  <!-- FLAGSHIP PRODUCTION SAAS & KEY PROJECTS -->
+  <div class="section">
+    <div class="section-title">Flagship Production SaaS Systems &amp; Key Projects</div>
+
+    <!-- EduNexa SMS -->
+    <div class="proj-card">
+      <div class="proj-title-row">
+        <span class="proj-name">EduNexa SMS — Enterprise School Management SaaS</span>
+        <span class="proj-links">
+          Live App: <a href="https://edu-nexa-beta.vercel.app/" target="_blank">edu-nexa-beta.vercel.app</a>
+        </span>
+      </div>
+      <div class="proj-tech">Tech: Next.js 16 (App Router), React 19, Node.js, Express, MongoDB Atlas, AWS S3, Tailwind CSS</div>
+      <ul class="item-bullets">
+        <li>Architected an end-to-end multi-tenant institutional operations SaaS designed for schools, colleges, and educational academies.</li>
+        <li>Engineered 5 dedicated role portals (<strong>Super Admin, Teacher, Accountant, Parent, Student</strong>) with granular Role-Based Access Control (RBAC).</li>
+        <li>Automated the entire student billing lifecycle: single/batch fee voucher PDF generation, payment ledger reconciliation, and arrears tracking.</li>
+        <li>Implemented daily attendance tracking with automated parent SMS notifications and an examination grading engine generating digital report cards.</li>
+        <li>Designed multi-tenant schema partitioning in MongoDB Atlas with compound indexing to guarantee sub-150ms query response times under high concurrency.</li>
+      </ul>
+    </div>
+
+    <!-- PharmaLogic ERP -->
+    <div class="proj-card">
+      <div class="proj-title-row">
+        <span class="proj-name">PharmaLogic ERP — Pharmacy Management &amp; Offline-First POS System</span>
+        <span class="proj-links">
+          Demo: <a href="https://www.nabilahmad.site/products/pharmalogic" target="_blank">nabilahmad.site/products/pharmalogic</a>
+        </span>
+      </div>
+      <div class="proj-tech">Tech: MERN Stack (Node.js, Express, React, MongoDB), IndexedDB / Offline Cache, Barcode Scanner APIs, ESC/POS Thermal Printing</div>
+      <ul class="item-bullets">
+        <li>Engineered an enterprise pharmacy management platform supporting both cloud administration and <strong>offline-first POS cash registers</strong>.</li>
+        <li>Built an ultra-fast checkout billing engine with hardware barcode scanner integration, batch-expiry auto-alerts, and thermal receipt printing.</li>
+        <li>Implemented IndexedDB local cache synchronizing with MongoDB Atlas upon network reconnection, preventing sales stoppage during internet downtime.</li>
+        <li>Engineered real-time inventory management with purchase order reconciliation, multi-counter cash drawers, and profit/loss audit reports.</li>
+      </ul>
+    </div>
+
+    <!-- MedPulse AI -->
+    <div class="proj-card">
+      <div class="proj-title-row">
+        <span class="proj-name">MedPulse AI — Intelligent Clinical Management SaaS</span>
+        <span class="proj-links">
+          Live: <a href="https://mellifluous-sable-46367f.netlify.app" target="_blank">mellifluous-sable-46367f.netlify.app</a> | 
+          GitHub: <a href="https://github.com/nabilroghani/AI-Powered-Clinic-Management-SaaS" target="_blank">github.com/nabilroghani</a>
+        </span>
+      </div>
+      <div class="proj-tech">Tech: MongoDB, Express.js, React.js, Node.js, Google Gemini 2.0 API, Retrieval-Augmented Generation (RAG)</div>
+      <ul class="item-bullets">
+        <li>Multi-role clinic workspace connecting Clinic Admins, Physicians, Receptionists, and Patients with grounded AI clinical workflows.</li>
+        <li>Integrated Google Gemini 2.0 with MongoDB vector grounding for preliminary symptom triage and 1-click bilingual (English/Urdu) prescription simplifications.</li>
+        <li>Engineered serverless PDF generation microservice for clinical history exports and appointment lifecycle management.</li>
+      </ul>
+    </div>
+
+    <!-- BeanVerse -->
+    <div class="proj-card">
+      <div class="proj-title-row">
+        <span class="proj-name">BeanVerse — Real-Time Multi-Role Food Marketplace</span>
+        <span class="proj-links">
+          Live: <a href="https://bean-verse-hazel.vercel.app" target="_blank">bean-verse-hazel.vercel.app</a> | 
+          GitHub: <a href="https://github.com/nabilroghani/bean-verse" target="_blank">github.com/nabilroghani</a>
+        </span>
+      </div>
+      <div class="proj-tech">Tech: MongoDB, Express.js, React.js, Node.js, Socket.io (WebSockets), Stripe API</div>
+      <ul class="item-bullets">
+        <li>High-concurrency food ordering platform synchronizing Customers, Kitchen Merchants, and Dispatch Riders with live order state machines.</li>
+        <li>Socket.io real-time live order dispatch tracking, Stripe payment reconciliation, and cryptographic OTP physical delivery verification handshakes.</li>
+        <li>Eliminated query populate overhead and implemented compound MongoDB indexing, achieving sub-200ms API response latencies.</li>
+      </ul>
+    </div>
+
+    <!-- Production Developer Portfolio -->
+    <div class="proj-card">
+      <div class="proj-title-row">
+        <span class="proj-name">Production Developer Portfolio &amp; Case Studies Hub</span>
+        <span class="proj-links">
+          Live: <a href="https://www.nabilahmad.site" target="_blank">www.nabilahmad.site</a>
+        </span>
+      </div>
+      <div class="proj-tech">Tech: Next.js 16 (App Router), React 19, MongoDB Atlas, Cloudinary, Tailwind CSS, Vercel</div>
+      <ul class="item-bullets">
+        <li>Production portfolio featuring dual-mode inquiry routing (Recruiter Hiring vs Client Projects), ⌘K command palette, and dark/light modes.</li>
+        <li>Automated 301/308 domain migration redirects, JSON-LD Schema (Person, SoftwareApplication, FAQPage), and 24 prerendered static routes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+      <div>
+        <span class="item-title">BS Computer Science</span> — <span class="item-subtitle">University of Peshawar</span>
+        <div style="font-size: 8.2pt; color: #475569;">Sheikh Zayed Islamic Centre | Focus: Distributed Systems, Database Architecture &amp; Web Engineering</div>
+      </div>
+      <span class="item-meta">2022 – 2026 | CGPA: 3.32 / 4.00</span>
+    </div>
+    <div class="edu-item" style="margin-top: 3px;">
+      <div>
+        <span class="item-title">FSc Pre-Engineering</span> — <span class="item-subtitle">BISE Malakand</span>
+      </div>
+      <span class="item-meta">2020 – 2022</span>
+    </div>
+  </div>
+
+  <!-- CERTIFICATIONS & HACKATHONS -->
+  <div class="section">
+    <div class="section-title">Professional Certifications &amp; Competitions</div>
+    <ul class="item-bullets">
+      <li><strong>Saylani Mass IT Training (SMIT)</strong>: Advanced Web &amp; Mobile App Development Certification (MERN Stack &amp; Cloud Deployment), Peshawar (2025).</li>
+      <li><strong>National Vocational &amp; Technical Training Commission (NAVTTC)</strong>: Certified Web Development Specialist (2025).</li>
+      <li><strong>Hackathon Finalist</strong>: SMIT Coding Night Hackathon (2025) &amp; UET Peshawar Webathon Speed Coding Competition (2026).</li>
+    </ul>
+  </div>
+
+  <!-- LANGUAGES -->
+  <div class="section">
+    <div class="section-title">Languages</div>
+    <div style="font-size: 8.4pt; color: #334155;">
+      <strong>English</strong> (Professional Working Proficiency) &nbsp;•&nbsp; 
+      <strong>Urdu</strong> (Native / Bilingual) &nbsp;•&nbsp; 
+      <strong>Pashto</strong> (Native)
+    </div>
+  </div>
+
+</body>
+</html>
