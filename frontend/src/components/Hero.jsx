@@ -343,7 +343,7 @@ const Hero = () => {
                   University of Peshawar
                 </span>
                 <span className="text-[10px] text-slate-500 dark:text-[#8a83ab] font-medium">
-                  BS Computer Science
+                  BS CS · Sheikh Zayed Islamic Centre
                 </span>
               </div>
             </div>
