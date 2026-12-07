@@ -71,10 +71,7 @@ export default function HomePage() {
         {/* --- 1. Hero Section at top of the card --- */}
         <Hero />
 
-        {/* --- 2. Flagship Enterprise SaaS Systems Built by Nabil Ahmad --- */}
-        <ProductsShowcase />
-
-        {/* --- 3. Featured Projects (Best 4 Projects Only) --- */}
+        {/* --- 2. Featured Projects (Best 4 Projects Only) --- */}
         <section id="projects" className="py-12 sm:py-16 px-4 sm:px-8 md:px-10">
           <SectionHeading
             eyebrow="Selected Work"
@@ -104,6 +101,9 @@ export default function HomePage() {
             </Link>
           </div>
         </section>
+
+        {/* --- 3. Flagship Enterprise SaaS Systems Built by Nabil Ahmad --- */}
+        <ProductsShowcase />
 
         {/* --- 4. GitHub Stats Section --- */}
         <section className="py-12 sm:py-16 px-4 sm:px-8 md:px-10">
